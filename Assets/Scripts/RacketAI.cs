@@ -1,5 +1,4 @@
-using UnityEngine;
-
+ausing UnityEngine;
 public class RacketAI : Racket
 {
     public Transform ball;
@@ -57,6 +56,7 @@ public class RacketAI : Racket
         targetPosition,
         moveSpeed * Time.deltaTime
     );
+    }
     }
     
 }

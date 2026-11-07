@@ -81,7 +81,7 @@ Primer, he utilitzat `Time.timeSinceLevelLoad` per a obtindre el temps que ha pa
 Per a augmentar la velocitat de manera progressiva, he utilitzat `Mathf.Lerp()`, que permet calcular un valor intermedi entre dos valors.He establit que la velocitat inicial siga la meitat de l'original (`0.5f`) i que augmente progressivament fins a multiplicar-se per 3 (`3f`).Així, al principi de la partida la raqueta es mou més lentament i és més fàcil marcar-li punts, però, conforme passa el temps, augmenta la seua velocitat i es torna més difícil de superar.
 
 
-Finalment, he mantingut el mateix mètode `Vector3.MoveTowards()` dels exercicis anteriors perquè la raqueta continue seguint la posició vertical de la pilota.Amb estos canvis, he aconseguit que la IA comence amb una dificultat baixa i augmente progressivament fins a arribar a la velocitat màxima establida.
+Finalment, he mantingut el mateix mètode `Vector3.MoveTowards()` dels exercicis anteriors perquè la raqueta continue seguint la posició vertical de la pilota.Amb estos canvis, he aconseguit que la IA comence amb una dificultat baixa i augmente progressivament fins a arribar a la velocitat màxima establida.  
 
 ```csharp
 protected override void Movement()

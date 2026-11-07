@@ -1,11 +1,11 @@
 [Licensing::Module] Trying to connect to existing licensing client channel...
 Built from '6000.3/staging' branch; Version is '6000.3.25f1 (e1dba0a9aba4) revision 14801824'; Using compiler version '194234433'; Build Type 'Release'
-[Licensing::IpcConnector] Successfully connected to: "LicenseClient-v7N6fkgdwEjV5UfqjAU8I" at "2026-11-03T22:34:43.7234908Z"
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-kV26l56yyTd8Pr3PvmwA0" at "2026-11-07T22:42:45.976472Z"
 OS: 'Windows 11  (10.0.26200) Professional' Language: 'es' Physical Memory: 32472 MB
 BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1
 System  architecture: x64
 Process architecture: x64
-Date: 2026-11-03T22:34:43Z
+Date: 2026-11-07T22:42:45Z
 
 COMMAND LINE ARGUMENTS:
 C:\Program Files\Unity\Hub\Editor\6000.3.25f1\Editor\Unity.exe
@@ -19,11 +19,11 @@ C:/Users/pupur/Desktop/pxia-26-27-iesme-practica-1-1-astridbonilla-main
 -logFile
 Logs/AssetImportWorker1.log
 -srvPort
-57290
+57128
 -parentPid
-14644
+18608
 -analyticsCloudUserId
-anonymous
+6872898193795
 -analyticsLocalProjectId
 840ac3156fa80744ab7a2f673efc2789
 -editorAnalyticsEnabled
@@ -33,7 +33,7 @@ anonymous
 -cbmMachineId
 Qf0GF1gJ1DV+qsxTkZJrCHEmOS8=
 -licensingIpc
-LicenseClient-v7N6fkgdwEjV5UfqjAU8I
+LicenseClient-kV26l56yyTd8Pr3PvmwA0
 -job-worker-count
 11
 -background-job-worker-count
@@ -80,12 +80,12 @@ C:/Users/pupur/Desktop/pxia-26-27-iesme-practica-1-1-astridbonilla-main
     "memorysetup-job-temp-allocator-block-size-background=1048576"
     "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
     "memorysetup-temp-allocator-size-cloud-worker=32768"
-Player connection [22468]  Target information:
+Player connection [27900]  Target information:
 
-Player connection [22468]  * "[IP] 192.168.0.59 [Port] 0 [Flags] 2 [Guid] 1894803595 [EditorId] 1894803595 [Version] 1048832 [Id] WindowsEditor(7,Astrid) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+Player connection [27900]  * "[IP] 192.168.0.59 [Port] 0 [Flags] 2 [Guid] 2871468483 [EditorId] 2871468483 [Version] 1048832 [Id] WindowsEditor(7,Astrid) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
 
-Player connection [22468] Host joined multi-casting on [225.0.0.222:54997]...
-Player connection [22468] Host joined alternative multi-casting on [225.0.0.222:34997]...
+Player connection [27900] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [27900] Host joined alternative multi-casting on [225.0.0.222:34997]...
 JobSystem: Creating JobQueue using job-worker-count value 11
 Input System module state changed to: Initialized.
 [Physics::Module] Initialized fallback backend.
@@ -97,7 +97,7 @@ Library Redirect Path: Library/
 [Physics::Module] SDK Version: 4.1.2
 [Physics::Module] Integration Version: 1.0.0
 [Physics::Module] Threading Mode: Multi-Threaded
-Refreshing native plugins compatible for Editor in 3.23 ms, found 3 plugins.
+Refreshing native plugins compatible for Editor in 6.19 ms, found 3 plugins.
 Preloading 0 native plugins for Editor in 0.00 ms.
 Initialize engine version: 6000.3.25f1 (e1dba0a9aba4)
 [Subsystems] Discovering subsystems at path C:/Program Files/Unity/Hub/Editor/6000.3.25f1/Editor/Data/Resources/UnitySubsystems
@@ -115,29 +115,29 @@ Initialize mono
 Mono path[0] = 'C:/Program Files/Unity/Hub/Editor/6000.3.25f1/Editor/Data/Managed'
 Mono path[1] = 'C:/Program Files/Unity/Hub/Editor/6000.3.25f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
 Mono config path = 'C:/Program Files/Unity/Hub/Editor/6000.3.25f1/Editor/Data/MonoBleedingEdge/etc'
-Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56920
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56948
 Begin MonoManager ReloadAssembly
-Registering precompiled unity dll's ...
-Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.3.25f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
-Registered in 0.002615 seconds.
 [Licensing::Client] Error: HandshakeResponse reported an error:
 	ResponseCode: 505
 	ResponseStatus: Unsupported protocol version '1.18.3'.
-[Licensing::Module] Error: Failed to handshake to channel: "LicenseClient-v7N6fkgdwEjV5UfqjAU8I"
-[Licensing::IpcConnector] LicenseClient-v7N6fkgdwEjV5UfqjAU8I channel disconnected successfully.
-[Licensing::IpcConnector] Successfully connected to: "LicenseClient-Astrid-6000.3.25" at "2026-11-03T22:34:45.3607293Z"
-[Licensing::Client] Code 10 while verifying Licensing Client signature (process Id: 26516, path: "C:/Program Files/Unity/Hub/Editor/6000.3.25f1/Editor/Data/Resources/Licensing/Client/Unity.Licensing.Client.exe")
+[Licensing::Module] Error: Failed to handshake to channel: "LicenseClient-kV26l56yyTd8Pr3PvmwA0"
+[Licensing::IpcConnector] LicenseClient-kV26l56yyTd8Pr3PvmwA0 channel disconnected successfully.
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-Astrid-6000.3.25" at "2026-11-07T22:42:48.7110428Z"
+[Licensing::Client] Code 10 while verifying Licensing Client signature (process Id: 7644, path: "C:/Program Files/Unity/Hub/Editor/6000.3.25f1/Editor/Data/Resources/Licensing/Client/Unity.Licensing.Client.exe")
 [Licensing::Module] LicensingClient has failed validation; ignoring
 [Licensing::Client] Handshaking with LicensingClient:
   Version:                 1.18.3+d7ffd15
-  Session Id:              c95f595080124f478892aad0a3df8307
-  Correlation Id:          7eef80fba8f986878972b40bfc56cb11
-  External correlation Id: 4725634778193797814
+  Session Id:              10ce94303f4b4ebd919150f23f9e7b37
+  Correlation Id:          8d3701e4f7d452351778c008a5a9ae77
+  External correlation Id: 3278503322884945018
   Machine Id:              Qf0GF1gJ1DV+qsxTkZJrCHEmOS8=
 [Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-Astrid-6000.3.25" (connect: 0.00s, validation: 0.00s, handshake: 0.01s)
-[Licensing::IpcConnector] Successfully connected to: "LicenseClient-Astrid-6000.3.25-notifications" at "2026-11-03T22:34:45.3735853Z"
-[Licensing::Module] Licensing Background thread has ended after 1.65s
-- Loaded All Assemblies, in  0.653 seconds
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-Astrid-6000.3.25-notifications" at "2026-11-07T22:42:48.7293194Z"
+[Licensing::Module] Licensing Background thread has ended after 2.75s
+Registering precompiled unity dll's ...
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.3.25f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
+Registered in 0.004267 seconds.
+- Loaded All Assemblies, in  1.086 seconds
 Native extension for WindowsStandalone target not found
 Package Manager log level set to [2]
 [Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
@@ -145,35 +145,35 @@ Package Manager log level set to [2]
 [Package Manager] Cannot connect to Unity Package Manager local server
 ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
 Mono: successfully reloaded assembly
-- Finished resetting the current domain, in  0.660 seconds
-Domain Reload Profiling: 1306ms
-	BeginReloadAssembly (215ms)
+- Finished resetting the current domain, in  1.093 seconds
+Domain Reload Profiling: 2167ms
+	BeginReloadAssembly (338ms)
 		ExecutionOrderSort (0ms)
 		DisableScriptedObjects (0ms)
 		BackupInstance (0ms)
 		ReleaseScriptingObjects (0ms)
 		CreateAndSetChildDomain (1ms)
-	RebuildCommonClasses (59ms)
-	RebuildNativeTypeToScriptingClass (25ms)
-	initialDomainReloadingComplete (79ms)
-	LoadAllAssembliesAndSetupDomain (268ms)
-		LoadAssemblies (206ms)
+	RebuildCommonClasses (89ms)
+	RebuildNativeTypeToScriptingClass (32ms)
+	initialDomainReloadingComplete (126ms)
+	LoadAllAssembliesAndSetupDomain (489ms)
+		LoadAssemblies (330ms)
 		RebuildTransferFunctionScriptingTraits (0ms)
-		AnalyzeDomain (264ms)
-			TypeCache.Refresh (262ms)
-				TypeCache.ScanAssembly (241ms)
+		AnalyzeDomain (481ms)
+			TypeCache.Refresh (477ms)
+				TypeCache.ScanAssembly (445ms)
 			BuildScriptInfoCaches (0ms)
 			ResolveRequiredComponents (1ms)
-	FinalizeReload (660ms)
+	FinalizeReload (1094ms)
 		ReleaseScriptCaches (0ms)
 		RebuildScriptCaches (0ms)
-		SetupLoadedEditorAssemblies (597ms)
+		SetupLoadedEditorAssemblies (996ms)
 			LogAssemblyErrors (0ms)
-			InitializePlatformSupportModulesInManaged (75ms)
-			SetLoadedEditorAssemblies (5ms)
-			BeforeProcessingInitializeOnLoad (124ms)
-			ProcessInitializeOnLoadAttributes (250ms)
-			ProcessInitializeOnLoadMethodAttributes (143ms)
+			InitializePlatformSupportModulesInManaged (138ms)
+			SetLoadedEditorAssemblies (9ms)
+			BeforeProcessingInitializeOnLoad (246ms)
+			ProcessInitializeOnLoadAttributes (414ms)
+			ProcessInitializeOnLoadMethodAttributes (189ms)
 			AfterProcessingInitializeOnLoad (0ms)
 			EditorAssembliesLoaded (0ms)
 		ExecutionOrderSort2 (0ms)
@@ -187,185 +187,77 @@ Domain Reload Profiling: 1306ms
 ========================================================================
 Worker process is ready to serve import requests
 Import Worker Mode flag is 0x00
+Curl error 3: URL rejected: Malformed input to a URL function
 Begin MonoManager ReloadAssembly
-- Loaded All Assemblies, in  0.890 seconds
-Refreshing native plugins compatible for Editor in 1.58 ms, found 3 plugins.
+- Loaded All Assemblies, in  1.654 seconds
+Refreshing native plugins compatible for Editor in 4.34 ms, found 3 plugins.
 Native extension for WindowsStandalone target not found
 [Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
 [Package Manager] Unable to send message (not connected to server process).
 [Package Manager] Cannot connect to Unity Package Manager local server
-Refreshing native plugins compatible for Editor in 1.69 ms, found 3 plugins.
+Refreshing native plugins compatible for Editor in 3.12 ms, found 3 plugins.
 [Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
 [Package Manager] Unable to send message (not connected to server process).
 [Package Manager] Cannot connect to Unity Package Manager local server
 ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
 Mono: successfully reloaded assembly
-- Finished resetting the current domain, in  0.804 seconds
-Domain Reload Profiling: 1689ms
-	BeginReloadAssembly (285ms)
+- Finished resetting the current domain, in  1.642 seconds
+Domain Reload Profiling: 3285ms
+	BeginReloadAssembly (522ms)
 		ExecutionOrderSort (0ms)
-		DisableScriptedObjects (7ms)
+		DisableScriptedObjects (14ms)
 		BackupInstance (0ms)
 		ReleaseScriptingObjects (0ms)
-		CreateAndSetChildDomain (31ms)
-	RebuildCommonClasses (62ms)
-	RebuildNativeTypeToScriptingClass (22ms)
-	initialDomainReloadingComplete (55ms)
-	LoadAllAssembliesAndSetupDomain (460ms)
-		LoadAssemblies (411ms)
+		CreateAndSetChildDomain (79ms)
+	RebuildCommonClasses (94ms)
+	RebuildNativeTypeToScriptingClass (31ms)
+	initialDomainReloadingComplete (91ms)
+	LoadAllAssembliesAndSetupDomain (904ms)
+		LoadAssemblies (821ms)
 		RebuildTransferFunctionScriptingTraits (0ms)
-		AnalyzeDomain (221ms)
-			TypeCache.Refresh (163ms)
-				TypeCache.ScanAssembly (144ms)
-			BuildScriptInfoCaches (47ms)
-			ResolveRequiredComponents (6ms)
-	FinalizeReload (804ms)
+		AnalyzeDomain (372ms)
+			TypeCache.Refresh (270ms)
+				TypeCache.ScanAssembly (241ms)
+			BuildScriptInfoCaches (85ms)
+			ResolveRequiredComponents (7ms)
+	FinalizeReload (1644ms)
 		ReleaseScriptCaches (0ms)
 		RebuildScriptCaches (0ms)
-		SetupLoadedEditorAssemblies (636ms)
+		SetupLoadedEditorAssemblies (1327ms)
 			LogAssemblyErrors (0ms)
-			InitializePlatformSupportModulesInManaged (2ms)
-			SetLoadedEditorAssemblies (5ms)
-			BeforeProcessingInitializeOnLoad (142ms)
-			ProcessInitializeOnLoadAttributes (412ms)
-			ProcessInitializeOnLoadMethodAttributes (66ms)
-			AfterProcessingInitializeOnLoad (7ms)
-			EditorAssembliesLoaded (0ms)
+			InitializePlatformSupportModulesInManaged (4ms)
+			SetLoadedEditorAssemblies (7ms)
+			BeforeProcessingInitializeOnLoad (297ms)
+			ProcessInitializeOnLoadAttributes (857ms)
+			ProcessInitializeOnLoadMethodAttributes (139ms)
+			AfterProcessingInitializeOnLoad (22ms)
+			EditorAssembliesLoaded (1ms)
 		ExecutionOrderSort2 (0ms)
-		AwakeInstancesAfterBackupRestoration (9ms)
+		AwakeInstancesAfterBackupRestoration (20ms)
 Launched and connected shader compiler UnityShaderCompiler.exe after 0.02 seconds
-Refreshing native plugins compatible for Editor in 1.92 ms, found 3 plugins.
+Refreshing native plugins compatible for Editor in 5.02 ms, found 3 plugins.
 Preloading 0 native plugins for Editor in 0.00 ms.
 Unloading 0 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 2848 unused Assets / (0.7 MB). Loaded Objects now: 3432.
-Memory consumption went from 96.9 MB to 96.2 MB.
-Total: 8.506200 ms (FindLiveObjects: 0.572600 ms CreateObjectMapping: 0.246700 ms MarkObjects: 6.678200 ms  DeleteObjects: 1.006400 ms)
+Curl error 3: URL rejected: Malformed input to a URL function
+Unloading 2848 unused Assets / (0.9 MB). Loaded Objects now: 3432.
+Memory consumption went from 97.0 MB to 96.2 MB.
+Total: 13.440700 ms (FindLiveObjects: 0.768400 ms CreateObjectMapping: 0.354900 ms MarkObjects: 10.886200 ms  DeleteObjects: 1.428500 ms)
 
 ========================================================================
 Received Import Request.
-  Time since last request: 463188.140889 seconds.
-  path: Assets/Audio/Mixer.mixer
-  artifactKey: Guid(4af427d570b68324bbaf757e4bf4050c) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Audio/Mixer.mixer using Guid(4af427d570b68324bbaf757e4bf4050c) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) Curl error 3: URL rejected: Malformed input to a URL function
-(ScriptedImporter)Refreshing native plugins compatible for Editor in 1.98 ms, found 3 plugins.
-Preloading 0 native plugins for Editor in 0.00 ms.
- -> (artifact id: '8fa651c822b45edcb9a0422b350a5873') in 0.1894358 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 7
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000029 seconds.
-  path: Assets/Sprites/WallColor.mat
-  artifactKey: Guid(241a2580e2fd4214a966c4a235f75fb9) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Sprites/WallColor.mat using Guid(241a2580e2fd4214a966c4a235f75fb9) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'd5eea787221384ad2ce6d841ca52b1a7') in 0.0504722 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000036 seconds.
-  path: Assets/Audio/bat_hit_ball.wav
-  artifactKey: Guid(8c9512ee340e4714cac04977cc5d669c) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Audio/bat_hit_ball.wav using Guid(8c9512ee340e4714cac04977cc5d669c) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '1e0beecd5575674242fc6d29d8ba38d8') in 0.054415 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000039 seconds.
+  Time since last request: 39787.924658 seconds.
   path: Assets/Scripts/RacketAI.cs
-  artifactKey: Guid(f6e3ed7cd19a9cc4bb983e958088bdde) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Scripts/RacketAI.cs using Guid(f6e3ed7cd19a9cc4bb983e958088bdde) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'ef6b435c6bbcaeed571b20a039206647') in 0.0215145 seconds
+  artifactKey: Guid(f6e3ed7cd19a9cc4bb983e958088bdde) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scripts/RacketAI.cs using Guid(f6e3ed7cd19a9cc4bb983e958088bdde) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '7d3ffe0a111778595653b67569324896') in 0.0182818 seconds
 Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
 
 ========================================================================
-Received Import Request.
-  Time since last request: 0.000205 seconds.
-  path: Assets/Scripts/HumanRacket.cs
-  artifactKey: Guid(4c489558fd1b1d243bec7f6b30f637d3) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Scripts/HumanRacket.cs using Guid(4c489558fd1b1d243bec7f6b30f637d3) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '05f39aacd87a0d8e699e19c32a964749') in 0.0201409 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+Received Prepare
+Refreshing native plugins compatible for Editor in 4.03 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 0 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 2837 unused Assets / (1.1 MB). Loaded Objects now: 3434.
+Memory consumption went from 96.8 MB to 95.8 MB.
+Total: 15.291000 ms (FindLiveObjects: 0.555500 ms CreateObjectMapping: 0.219200 ms MarkObjects: 12.474100 ms  DeleteObjects: 2.038000 ms)
 
-========================================================================
-Received Import Request.
-  Time since last request: 0.000115 seconds.
-  path: Assets/Scripts/TagManager.cs
-  artifactKey: Guid(0fad357cee94f14498dba893944e7021) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Scripts/TagManager.cs using Guid(0fad357cee94f14498dba893944e7021) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'f6e749a5084ea82c7ae599178dfbf4bc') in 0.019393 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000143 seconds.
-  path: Assets/Sprites/WallColorWhite.mat
-  artifactKey: Guid(bb7eeee0d73c9e1bab37249ba8ae4846) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Sprites/WallColorWhite.mat using Guid(bb7eeee0d73c9e1bab37249ba8ae4846) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '67fcdd728179c7c31601da5ba086aa66') in 0.018283 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000077 seconds.
-  path: Assets/Physics/BallPhysics.physicsMaterial2D
-  artifactKey: Guid(fba2890279e7987449dab7c787371207) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Physics/BallPhysics.physicsMaterial2D using Guid(fba2890279e7987449dab7c787371207) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '91bf040f9c6cad40fb017dc9180d8805') in 0.025633 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000144 seconds.
-  path: Assets/Fonts/pong-score.ttf
-  artifactKey: Guid(f1ebf6073e9eac559a089a9f089ba7f0) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Fonts/pong-score.ttf using Guid(f1ebf6073e9eac559a089a9f089ba7f0) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '9b7ee56497c340fa624697e3b953917d') in 0.0405089 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000031 seconds.
-  path: Assets/Fonts/ITCKRIST.TTF
-  artifactKey: Guid(542b2659373b3214c93b8e06b7622988) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Fonts/ITCKRIST.TTF using Guid(542b2659373b3214c93b8e06b7622988) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '72d86446aefd0a8298c1c4f70466dd54') in 0.0273903 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 772.697184 seconds.
-  path: Assets/Audio/cheer.wav
-  artifactKey: Guid(f62c808bc914dda4e97c3cf1220346d5) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Audio/cheer.wav using Guid(f62c808bc914dda4e97c3cf1220346d5) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '6267acbfb36d2619831b1fc0620902f5') in 0.1801618 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.550808 seconds.
-  path: Assets/Fonts/pong-score.ttf
-  artifactKey: Guid(f1ebf6073e9eac559a089a9f089ba7f0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Fonts/pong-score.ttf using Guid(f1ebf6073e9eac559a089a9f089ba7f0) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '31b7332c6c26dfb63d295a6772ddecc8') in 0.1234682 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 4
-
-========================================================================
-Received Import Request.
-  Time since last request: 1.955590 seconds.
-  path: Assets/Sprites/line.png
-  artifactKey: Guid(4d139f5cb0d508f4c926a520456cfbc3) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Sprites/line.png using Guid(4d139f5cb0d508f4c926a520456cfbc3) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '6fb1da3d378011cb500912c619838719') in 0.0591342 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000032 seconds.
-  path: Assets/Sprites/WallColor.mat
-  artifactKey: Guid(241a2580e2fd4214a966c4a235f75fb9) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Sprites/WallColor.mat using Guid(241a2580e2fd4214a966c4a235f75fb9) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'c64161680107418f07cdf1c90819ed69') in 0.0962913 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000029 seconds.
-  path: Assets/Sprites/wp7347036.jpg
-  artifactKey: Guid(23eafdcef3d2d284d811d2f227532e0b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Sprites/wp7347036.jpg using Guid(23eafdcef3d2d284d811d2f227532e0b) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'e80cd69bd86b495eec5befdfa89096e4') in 0.0521686 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-Editor requested this worker to shutdown with reason: Scaling down because of idle timeout
-AssetImportWorkerClient::OnTransportError - code=2 error=End of file
-AssetImportWorker is now disconnected from the server
-Process exiting
-Exiting without the bug reporter. Application will terminate with return code 0
+Prepare: number of updated asset objects reloaded= 0
